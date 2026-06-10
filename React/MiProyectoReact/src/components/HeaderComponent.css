@@ -1,0 +1,21 @@
+.header {
+    background-color: aqua;
+    color:aliceblue;
+
+    .title{
+        margin:0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .header-list{
+        padding: 20px;
+        display: flex;
+        justify-content: space-around;
+
+        .link{
+            color:aliceblue;
+            text-decoration: none;
+        }
+    }
+}
